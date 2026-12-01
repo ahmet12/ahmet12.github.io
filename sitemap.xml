@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kylindravia.com/</loc></url>
+  <url><loc>https://kylindravia.com/play-neighborhood/</loc></url>
+  <url><loc>https://kylindravia.com/play-neighborhood/support/</loc></url>
+  <url><loc>https://kylindravia.com/play-neighborhood/privacy/</loc></url>
+  <url><loc>https://kylindravia.com/play-neighborhood/terms/</loc></url>
   <url><loc>https://kylindravia.com/ourden/</loc></url>
   <url><loc>https://kylindravia.com/ourden/privacy/</loc></url>
   <url><loc>https://kylindravia.com/ourden/help/</loc></url>
