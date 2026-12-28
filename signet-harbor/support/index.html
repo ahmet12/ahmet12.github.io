@@ -10,14 +10,24 @@
 <body><main><article>
   <p class="eyebrow">Kylindravia · Developer tools</p>
   <h1>Signet Harbor Support</h1>
+  <h2 id="storage">Do I need to upgrade my vault?</h2>
+  <p>Installing an update leaves your existing vault in its original format. If you still see a 256-entry limit, you can keep using that vault or move it to 2.0 storage. Folders share one entry in the original format. A file attached to a record adds to its size without taking a separate entry.</p>
+  <p>Before changing formats, export an encrypted backup and make sure you can access your original recovery key. Store them separately. Check the installed version on <strong>every</strong> device that uses the vault. If any device still needs an older version, wait.</p>
+  <ul>
+    <li><strong>Local vault on Mac, iPhone or iPad.</strong> In version 2.0.1 or later, unlock as usual and choose <strong>Vault actions → Use 2.0 storage</strong>. Keep the same recovery key.</li>
+    <li><strong>Shared Google Drive vault.</strong> Update the Mac and all participating mobile devices to 2.0.1 or later. Let pending edits sync, then keep each mobile vault unlocked and open. On Mac choose <strong>Vault actions → Upgrade Drive vault with Touch ID</strong>. Wait for verification and check sync on each device before editing again.</li>
+    <li><strong>Existing iCloud vault.</strong> Keep using its current format. The Drive upgrade applies only to Drive.</li>
+  </ul>
+  <p>If verification pauses, reconnect the devices and keep the vaults linked. An older device that previously saved changes may need to participate. Keep all copies and contact support before resetting a device or removing cloud files.</p>
   <h2>Connect a second device</h2>
-  <p>In version 1.4, unlock the device that holds your records. Choose <strong>Connect Google Drive</strong>, select your Google account and wait for <strong>Up to date</strong>. On a new device, enter your private key under <strong>Use existing key</strong> during setup. Open the vault and connect the same Google account. Signet Harbor finds the matching encrypted vault automatically.</p>
+  <p>For an upgraded Drive vault, start on the current device. Finish syncing and export a fresh encrypted backup. On a new installation, use <strong>Recover vault</strong> with that file and your original recovery key. Connect the same Google account before editing. A backup that differs from the shared records cannot join the upgraded group. Preserve both copies if they differ.</p>
   <h2>Changes made offline</h2>
-  <p>The home screen shows the last verified check and any pending changes. Keep the vault open when reconnecting so it can verify the latest records. If two devices edit the same record differently, both versions appear. Look for <strong>Preserved version</strong> beside the additional copy.</p>
-  <h2>Restore a portable backup</h2>
-  <p>Choose <strong>Back up</strong> in Vault actions to export an encrypted file. To recover, enter the same recovery key during device setup, then choose <strong>Restore backup</strong> and select the file. In a Drive-linked vault, the app merges the records. In a local-only vault, it asks before replacing the local records.</p>
+  <p>Keep the vault open when reconnecting so it can verify pending changes. If two devices edit the same record differently, look for a preserved version and compare both copies.</p>
   <h2>Unlock and recovery</h2>
-  <p>Your device needs an enrolled strong biometric. An optional Authenticator entry belongs to the device that enrolled it. Keep the private recovery key separately from the backup. Kylindravia cannot retrieve a lost key.</p>
+  <p>Free daily unlock uses an Authenticator code and needs internet access. The Authenticator entry belongs to the device where you set it up. With an accessible encrypted backup and the matching recovery key, you can open the records offline. Kylindravia cannot retrieve a lost key.</p>
+  <h2 id="pro">Restore Pro on another device</h2>
+  <p>On iPhone or iPad, open Signet Harbor Pro and choose <strong>Restore Apple purchase</strong> with the Apple Account that paid for it. To use that purchase on Mac, choose <strong>Restore or connect with Google</strong>, then <strong>Share this Apple purchase</strong>. On Mac, select <strong>Restore Pro with Google</strong> in Settings with the same Google account.</p>
+  <p>Restoring a license does not transfer your vault. Set up encrypted sync or recover a backup separately.</p>
   <h2>Contact</h2>
   <p>For technical support or purchase questions, email <a href="mailto:kylindravia@gmail.com">kylindravia@gmail.com</a>. Include the app version, operating system and the step where the problem occurred. Keep passwords, recovery keys, codes and signing files private.</p>
   <nav aria-label="Product information"><a href="/signet-harbor/">Signet Harbor</a> · <a href="/signet-harbor/privacy/">Privacy Notice</a> · <a href="/signet-harbor/terms/">Terms of Use</a></nav>

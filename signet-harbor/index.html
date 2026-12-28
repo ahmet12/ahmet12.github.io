@@ -3,35 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An encrypted backup vault for development credentials and signing files on Mac, iPhone and iPad.">
-  <title>Signet Harbor | Kylindravia</title>
-  <link rel="stylesheet" href="../styles.css">
+  <meta name="theme-color" content="#113f3b">
+  <meta name="description" content="Keep passwords, API keys, certificates and signing files in one encrypted vault. Download Signet Harbor for Mac, iPhone and iPad.">
+  <title>Signet Harbor · Encrypted vault | Kylindravia</title>
+  <link rel="canonical" href="https://kylindravia.com/signet-harbor/">
+  <link rel="icon" href="/assets/signet-harbor-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/studio.css">
+  <link rel="stylesheet" href="harbor.css">
 </head>
-<body><main><article>
-  <p class="eyebrow">Kylindravia · Developer tools</p>
-  <h1>Signet Harbor</h1>
-  <img src="/assets/signet-harbor-mark.svg" width="76" height="76" alt="">
-  <p>Keep API keys, certificates and signing files in one vault. Organize records by project and unlock with Authenticator. Pro supports Touch ID on Mac.</p>
-  <section aria-labelledby="download">
-    <h2 id="download">Download for Mac</h2>
-    <p>Version 2.0.1 for Apple silicon. Requires macOS 14 or later.</p>
-    <nav class="download-links" aria-label="Mac downloads">
-      <a class="download-button" href="https://github.com/ahmet12/signet-harbor-releases/releases/download/v2.0.1/Signet-Harbor-2.0.1-macOS-arm64.zip">Download ZIP</a>
-      <a href="https://github.com/ahmet12/signet-harbor-releases/releases/download/v2.0.1/SHA256SUMS-macOS.txt">SHA-256 checksum</a>
-    </nav>
-    <p>Open the ZIP and move Signet Harbor to Applications. With Homebrew, run</p>
-    <pre class="install-command"><code>brew install --cask ahmet12/tap/signet-harbor</code></pre>
-  </section>
-  <section aria-labelledby="iphone-download">
-    <h2 id="iphone-download">Download for iPhone and iPad</h2>
-    <nav class="download-links" aria-label="App Store by country">
-      <a class="download-button" href="https://apps.apple.com/tr/app/signet-harbor/id6840670702">App Store · Türkiye</a>
-      <a class="download-button" href="https://apps.apple.com/us/app/signet-harbor/id6840670702">App Store · United States</a>
-    </nav>
-  </section>
-  <h2>Back up and recover</h2>
-  <p>Connect your own Google Drive to sync encrypted records between Mac and Android. Use the same recovery key and Google account on both devices. Different edits to the same record are saved as separate versions.</p>
-  <p>You can also export a portable encrypted backup. The backup file and recovery key let you restore a vault offline.</p>
-  <nav aria-label="Product information"><a href="/signet-harbor/support/">Support</a> · <a href="/signet-harbor/privacy/">Privacy Notice</a> · <a href="/signet-harbor/terms/">Terms of Use</a></nav>
-</article><footer><a href="/">Kylindravia</a></footer></main></body>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="page-width site-header">
+    <a class="brand" href="/"><img src="/assets/kylindravia-mark.png" width="36" height="36" alt=""><span>Kylindravia</span></a>
+    <nav aria-label="Product" class="primary-nav"><a href="#pro">Pro</a><a href="support/">Support</a></nav>
+  </header>
+  <main id="main">
+    <div class="page-width harbor">
+      <div>
+        <p class="eyebrow"><img src="/assets/signet-harbor-mark.svg" width="40" height="40" alt="">Developer tools</p>
+        <h1>Signet Harbor</h1>
+        <p class="intro">One encrypted vault for your everyday passwords, API keys, certificates and signing files. Keep it on one device or sync it through your own cloud.</p>
+        <div class="actions"><a class="action" href="#download">Download for Mac <span aria-hidden="true">↓</span></a><a href="#iphone-download">iPhone &amp; iPad</a></div>
+      </div>
+      <img class="beacon" src="beacon.svg" width="520" height="430" alt="">
+    </div>
+    <div class="sheet">
+      <div class="page-width">
+        <div class="features">
+          <section>
+            <h2>Logins and projects</h2>
+            <p>Organize logins, secure notes and files in project folders. On iPhone and iPad, use Apple Password AutoFill to save a login or choose one to fill.</p>
+          </section>
+          <section>
+            <h2>Sync on your terms</h2>
+            <p>Sync encrypted changes through Google Drive, or use iCloud Drive on Apple devices. If two edits conflict, compare both versions before deciding which to keep.</p>
+          </section>
+          <section>
+            <h2>Offline recovery</h2>
+            <p>Export an encrypted backup. Keep the recovery key in a separate place so you can open the backup without a network connection.</p>
+          </section>
+        </div>
+        <section class="chapter" id="storage">
+          <div><p class="eyebrow">Storage 2.0</p><h2>Beyond 256 entries</h2></div>
+          <div>
+            <p>Vaults in the 2.0 format have no fixed record count. The encrypted archive can hold up to 20 MiB, with a limit of 8 MiB per file.</p>
+            <p>Updating the app keeps your current vault format. Before switching, check that every device has version 2.0.1 or later. Start a shared Google Drive upgrade on Mac. Existing iCloud groups keep their current format.</p>
+            <a href="support/#storage">Check the steps for your vault →</a>
+          </div>
+        </section>
+        <section class="chapter" id="pro">
+          <div><p class="eyebrow">Free and Pro</p><h2>What’s included</h2></div>
+          <div>
+            <p><strong>Free</strong> includes the vault, Authenticator unlock, encrypted sync, backups and recovery. Setup and daily Authenticator unlock require an internet connection.</p>
+            <p><strong>Pro</strong> is a one-time purchase on iPhone and iPad. Check a file’s SHA-256 fingerprint locally. Share your purchase with a Google account to restore Pro on Mac, where you can unlock with Touch ID. There’s no checkout on Mac.</p>
+            <p>Developers with separately installed tools can review Chrome and Edge login requests and paired Gradle tasks on Mac. APK signing requires macOS 15 or later. The browser extension and build tools are separate from the Mac download.</p>
+            <a href="support/#pro">Restore Pro on another device →</a>
+          </div>
+        </section>
+        <div class="downloads">
+          <section id="download">
+            <h2>Download for Mac</h2>
+            <p>Version 2.0.1 for Apple silicon. Requires macOS 14 or later.</p>
+            <nav class="actions" aria-label="Mac downloads">
+              <a class="action" href="https://github.com/ahmet12/signet-harbor-releases/releases/download/v2.0.1/Signet-Harbor-2.0.1-macOS-arm64.zip">Download ZIP <span aria-hidden="true">↓</span></a>
+              <a href="https://github.com/ahmet12/signet-harbor-releases/releases/download/v2.0.1/SHA256SUMS-macOS.txt">SHA-256 checksum</a>
+            </nav>
+            <p>Open the ZIP and move Signet Harbor to Applications. To install with Homebrew, run</p>
+            <pre><code>brew install --cask ahmet12/tap/signet-harbor</code></pre>
+          </section>
+          <section id="iphone-download">
+            <h2>iPhone and iPad</h2>
+            <p>Check the version in your local App Store before upgrading a shared vault.</p>
+            <nav class="actions" aria-label="App Store by country">
+              <a class="action" href="https://apps.apple.com/tr/app/signet-harbor/id6840670702">App Store · Türkiye</a>
+              <a href="https://apps.apple.com/us/app/signet-harbor/id6840670702">App Store · United States</a>
+            </nav>
+            <p><strong>Android</strong> is in closed testing. Invited testers can access the app and its Pro purchase through Google Play.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="page-width"><a href="/">Kylindravia</a><nav aria-label="Product information"><a href="support/">Support</a><a href="privacy/">Privacy Notice</a><a href="terms/">Terms of Use</a></nav></footer>
+</body>
 </html>
